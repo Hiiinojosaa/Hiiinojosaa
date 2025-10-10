@@ -2,7 +2,7 @@
 
 - 🌱 I’m currently learning **Web Development**
 
-- 📫 How to reach me **hiiinojosaa@gmail.com**[README.md](https://github.com/user-attachments/files/22466581/README.md)
+- 📫 How to reach me **hiiinojosaa@gmail.com**(https://github.com/user-attachments/files/22466581/README.md)
 
 
 <h3 align="left">Connect with me:</h3>
